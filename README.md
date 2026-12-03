@@ -1,22 +1,34 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
-  <img src="assets/banner-light.svg" alt="Leul Enquanhone. Applied AI, data science, computer vision. Statistics and Data Science at the University of Kentucky, May 2028." width="100%" />
-</picture>
+<a href="https://www.linkedin.com/in/leulenquanhone">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+    <img src="assets/hero-light.svg" alt="Leul Enquanhone. I build AI and data tools that people use to search, review, and decide. Statistics and Data Science, University of Kentucky, May 2028. Open to Summer 2027 internships." width="100%" />
+  </picture>
+</a>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/leulenquanhone">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:leulenq@gmail.com">Email</a> &nbsp;·&nbsp;
-  Open to Summer 2027 internships in applied AI, ML, and data science
+  <a href="https://www.linkedin.com/in/leulenquanhone"><img src="https://img.shields.io/badge/LinkedIn-leulenquanhone-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:leulenq@gmail.com"><img src="https://img.shields.io/badge/Email-leulenq%40gmail.com-c9a55a?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Based_in-Lexington%2C_KY-2b3137?style=flat-square" alt="Lexington, KY" />
 </p>
 
-### Now
+<br />
 
-- **Co-founder & lead engineer, [Pholio](https://github.com/leulenq/pholio-app).** A two-sided platform where models build portfolios and agencies search and cast talent. Launching January 2027.
-- **Undergraduate Research Assistant, Center for Applied AI (CAAI), UK.** Building an LLM knowledge tool for the College of Agriculture, Food and Environment that sorts news stories by strategic-plan topic and maps the Kentucky counties they mention to legislative districts. *In progress, internal.*
-- **Student Coordinator, PlantAI Forge, Sapkota Lab.** An AI workbench for plant phenotyping and biological imaging, funded by a $24,798 CATS AI Research Challenge award. I helped write the proposal.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-now-dark.svg" />
+  <img src="assets/h-now-light.svg" alt="01 Right now" width="100%" />
+</picture>
 
-### Selected work
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg" />
+  <img src="assets/now-light.svg" alt="Co-founder and lead engineer at Pholio, launching January 2027. Research assistant at UK's Center for Applied AI building an LLM knowledge tool (in progress). Student coordinator for PlantAI Forge in the Sapkota Lab, a $24,798 AI research award." width="100%" />
+</picture>
+
+<br /><br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-work-dark.svg" />
+  <img src="assets/h-work-light.svg" alt="02 Selected work" width="100%" />
+</picture>
 
 <table>
   <tr>
@@ -34,7 +46,7 @@
 </table>
 
 <details>
-<summary><b>What I built, project by project</b></summary>
+<summary><b>&nbsp;Read the details: what I built in each project</b></summary>
 
 <br />
 
@@ -52,10 +64,19 @@
 
 </details>
 
-### Toolkit
+<br />
 
-**Languages** Python · R · SQL · JavaScript/TypeScript · Bash  
-**AI & ML** PyTorch · scikit-learn · Ultralytics YOLO · OpenCV · LLM APIs · embeddings & hybrid retrieval  
-**Data & infra** PostgreSQL/pgvector · pandas · tidyverse · FastAPI · React · Node.js · Docker · GitHub Actions · SLURM/HPC
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-stack-dark.svg" />
+  <img src="assets/h-stack-light.svg" alt="03 Toolkit" width="100%" />
+</picture>
 
-<sub>Lexington, Kentucky · Most interested in AI for aviation and other safety-critical systems.</sub>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,r,postgres,pytorch,sklearn,opencv,fastapi,react,nodejs,ts,docker,githubactions,linux&perline=13" alt="Python, R, PostgreSQL, PyTorch, scikit-learn, OpenCV, FastAPI, React, Node.js, TypeScript, Docker, GitHub Actions, Linux" />
+</p>
+
+<p align="center"><sub>Also: SQL · Ultralytics YOLO · LLM APIs · embeddings & hybrid retrieval (pgvector) · pandas · tidyverse · SLURM/HPC</sub></p>
+
+<br />
+
+<p align="center"><sub>Most interested in AI for aviation and other safety-critical systems.</sub></p>
