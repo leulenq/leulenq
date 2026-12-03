@@ -1,7 +1,7 @@
 <a href="https://www.linkedin.com/in/leulenquanhone">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-    <img src="assets/hero-light.svg" alt="Leul Enquanhone. I build AI and data tools that people use to search, review, and decide. Statistics and Data Science, University of Kentucky, May 2028. Open to Summer 2027 internships." width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.v3.svg" />
+    <img src="assets/hero-light.v3.svg" alt="Leul Enquanhone. I build AI and data tools that people use to search, review, and decide. Statistics and Data Science, University of Kentucky, May 2028. Open to Summer 2027 internships." width="100%" />
   </picture>
 </a>
 
@@ -32,7 +32,7 @@
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/leulenq/pholio-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pholio-dark.svg" /><img src="assets/card-pholio-light.svg" alt="Pholio: natural-language talent search" width="100%" /></picture></a></td>
+    <td width="50%"><a href="https://github.com/leulenq/pholio-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pholio-dark.v3.svg" /><img src="assets/card-pholio-light.v3.svg" alt="Pholio: natural-language talent search" width="100%" /></picture></a></td>
     <td width="50%"><a href="https://github.com/Sapkota-Lab/StomatalPhenotypingPipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-stomata-dark.svg" /><img src="assets/card-stomata-light.svg" alt="Stomatal Phenotyping Pipeline" width="100%" /></picture></a></td>
   </tr>
   <tr>
