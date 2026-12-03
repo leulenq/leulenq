@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="580" height="250" viewBox="0 0 580 250">
 <rect x="0.5" y="0.5" width="579" height="249" rx="12" fill="#ffffff" stroke="#e4dfd3"/>
-<text x="28" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="2" fill="#a8843c">03 — FIELD DATA · STATISTICS</text>
-<text x="28" y="78" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#16181c">2026 Tomato Harvest</text>
-<text x="28" y="110" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#6b7079">Cleaned a 20-sheet field workbook, then ran site-by-site</text>
-<text x="28" y="131" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#6b7079">yield, grade, and °Brix analyses for four trial locations,</text>
-<text x="28" y="152" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#6b7079">with reports to the PI.</text>
+<text x="28" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="2" fill="#a8843c">03 — FIELD DATA · STATISTICS</text>
+<text x="28" y="78" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#16181c">2026 Tomato Harvest</text>
+<text x="28" y="112" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" fill="#6b7079">Cleaned a 20-sheet field workbook, then ran</text>
+<text x="28" y="136" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" fill="#6b7079">site-by-site yield, grade, and °Brix analyses for</text>
+<text x="28" y="160" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" fill="#6b7079">four trial locations, with reports to the PI.</text>
 <line x1="28" y1="186" x2="552" y2="186" stroke="#e4dfd3"/>
 <text x="28" y="222" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#a8843c">4 sites</text>
-<text x="128" y="221" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6b7079">1,100+ harvest records</text>
-<text x="552" y="221" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#6b7079">Python · pandas · Jupyter</text>
+<text x="131" y="221" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#6b7079">1,100+ harvest records</text>
+<text x="552" y="221" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#6b7079">Python · pandas · Jupyter</text>
 </svg>
