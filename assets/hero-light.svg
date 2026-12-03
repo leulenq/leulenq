@@ -21,10 +21,9 @@
 <text class="fade d2" x="58" y="168" font-family="Georgia, 'Times New Roman', serif" font-size="76" fill="#15171b">Leul Enquanhone</text>
 <path class="draw" d="M62 194 H 560" stroke="url(#rule)" stroke-width="2"/>
 <text class="fade d3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#676c75"><tspan x="62" y="234">I build <tspan fill="#15171b">AI and data tools</tspan> that people use</tspan><tspan x="62" y="262">to search, review, and decide.</tspan></text>
-<g class="fade d4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.5" fill="#676c75">
-<text x="62" y="312">STATISTICS &amp; DATA SCIENCE</text><text x="62" y="334" fill="#a8812f">UNIV. OF KENTUCKY · AI CERT · MAY 2028</text></g>
-<g class="fade d4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.5" fill="#676c75">
-<text x="440" y="312">FOCUS</text><text x="440" y="334" fill="#a8812f">APPLIED AI · CV · LLM SEARCH</text></g>
+<g class="fade d4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="1.2" fill="#676c75">
+<text x="62" y="312">STATISTICS &amp; DATA SCIENCE · UNIV. OF KENTUCKY · MAY 2028</text>
+<text x="62" y="334" fill="#a8812f">FOCUS — APPLIED AI · COMPUTER VISION · LLM SEARCH</text></g>
 <g class="fade d5"><rect x="750" y="40" width="390" height="296" rx="14" fill="#ffffff" stroke="#e3dccd" opacity=".92"/><text x="780" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#a8812f">0.88</text>
 <text x="780" y="140" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#676c75">mAP50 on unseen varieties</text><text x="960" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#a8812f">5,633</text>
 <text x="960" y="140" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#676c75">candidates scored on HPC</text><text x="780" y="254" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#a8812f">$24.8K</text>
