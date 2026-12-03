@@ -1,82 +1,52 @@
-<a href="https://www.linkedin.com/in/leulenquanhone">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.v3.svg" />
-    <img src="assets/hero-light.v3.svg" alt="Leul Enquanhone. I build AI and data tools that people use to search, review, and decide. Statistics and Data Science, University of Kentucky, May 2028. Open to Summer 2027 internships." width="100%" />
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg" />
+  <img src="assets/name-light.svg" alt="Leul Enquanhone" width="440" />
+</picture>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/leulenquanhone"><img src="https://img.shields.io/badge/LinkedIn-leulenquanhone-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:leulenq@gmail.com"><img src="https://img.shields.io/badge/Email-leulenq%40gmail.com-c9a55a?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Based_in-Lexington%2C_KY-2b3137?style=flat-square" alt="Lexington, KY" />
-</p>
+Statistics & Data Science at the University of Kentucky, graduating May 2028.
+
+I like building things people actually use. Most of my work sits where models meet messy, real data: a marketplace that matches talent to casting briefs, a vision pipeline for plant microscopy, and the data systems behind a working research lab.
 
 <br />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/h-now-dark.svg" />
-  <img src="assets/h-now-light.svg" alt="01 Right now" width="100%" />
-</picture>
+**Currently**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg" />
-  <img src="assets/now-light.svg" alt="Co-founder and lead engineer at Pholio, launching January 2027. Research assistant at UK's Center for Applied AI building an LLM knowledge tool (in progress). Student coordinator for PlantAI Forge in the Sapkota Lab, a $24,798 AI research award." width="100%" />
-</picture>
-
-<br /><br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/h-work-dark.svg" />
-  <img src="assets/h-work-light.svg" alt="02 Selected work" width="100%" />
-</picture>
-
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/leulenq/pholio-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pholio-dark.v3.svg" /><img src="assets/card-pholio-light.v3.svg" alt="Pholio: natural-language talent search" width="100%" /></picture></a></td>
-    <td width="50%"><a href="https://github.com/Sapkota-Lab/StomatalPhenotypingPipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-stomata-dark.svg" /><img src="assets/card-stomata-light.svg" alt="Stomatal Phenotyping Pipeline" width="100%" /></picture></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/Sapkota-Lab/tomato-harvest-analysis-2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-harvest-dark.svg" /><img src="assets/card-harvest-light.svg" alt="2026 Tomato Harvest Analysis" width="100%" /></picture></a></td>
-    <td width="50%"><a href="https://github.com/Sapkota-Lab/HarvestDB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-harvestdb-dark.svg" /><img src="assets/card-harvestdb-light.svg" alt="HarvestDB" width="100%" /></picture></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/Sapkota-Lab/ActinTrackCV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-actin-dark.svg" /><img src="assets/card-actin-light.svg" alt="ActinTrackCV" width="100%" /></picture></a></td>
-    <td width="50%"><a href="https://github.com/STA305-F26/project-wildlife-strikes-leulenq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-birdstrike-dark.svg" /><img src="assets/card-birdstrike-light.svg" alt="What Makes a Bird Strike Damaging?" width="100%" /></picture></a></td>
-  </tr>
-</table>
-
-<details>
-<summary><b>&nbsp;Read the details: what I built in each project</b></summary>
+Co-founder and lead engineer at Pholio, launching January 2027.  
+Research assistant at UK's Center for Applied AI, building an LLM tool for the College of Agriculture.  
+Student coordinator for PlantAI Forge in the Sapkota Lab, funded by a $24,798 CATS AI award.
 
 <br />
 
-**Pholio.** Built the product end to end using agentic coding tools: React web app, Node.js/PostgreSQL API, and a SwiftUI iOS app. For search, an LLM turns a casting brief into schema-validated filters on attributes talent chose to share. pgvector and keyword results are merged with reciprocal-rank fusion, and each match comes with an explanation. Face, age, and body attributes are kept out of search, and every AI feature is gated on consent.
+**Selected work**
 
-**Stomatal Phenotyping Pipeline.** Fine-tuned YOLOv12 on 1,000+ expert-annotated boxes, holding out whole tomato varieties to prevent leakage (mAP50 0.88). Calibrated scores with Platt scaling into a human-review tier (93.4% recall) and an auto-accept tier (0.90 precision). Ran checkpointed production inference on UK's SLURM GPU cluster, and built an external benchmark that rejected models that didn't transfer across species.
+[Pholio](https://github.com/leulenq/pholio-app) <sub>&nbsp; 2025 – now</sub>  
+A two-sided platform for models and agencies. Agencies describe who they need in plain English and get ranked matches back, each with a reason. Web, API and iOS.
 
-**2026 Tomato Harvest Analysis.** Helped plant and harvest the trials, then turned the 20-sheet field workbook into a clean dataset with a full audit log. Ran separate analyses for the High Tunnel, Robinson, South Farm, and Princeton sites: genotype yield rankings, grade composition and marketable share, cumulative yield, and a °Brix study that found a yield–sweetness trade-off (r = −0.55). Each batch went to the PI as a report, and I flagged the limits of the unreplicated Princeton design.
+[Stomatal Phenotyping Pipeline](https://github.com/Sapkota-Lab/StomatalPhenotypingPipeline) <sub>&nbsp; 2026</sub>  
+Finds and measures stomata in leaf microscopy. A fine-tuned YOLO model scores 0.88 mAP50 on tomato varieties it never saw, and calibrated confidence decides what a person still needs to check.
 
-**HarvestDB.** One of three developers on the lab's FastAPI/PostgreSQL/React app. Wrote the CSV upload validation, record CRUD, the importer for the cleaned workbook, and 29 pytest tests.
+[2026 Tomato Harvest](https://github.com/Sapkota-Lab/tomato-harvest-analysis-2026) <sub>&nbsp; 2026</sub>  
+From planting to the report. Cleaned a season of field records, then analyzed yield, grade and sweetness across four trial sites for the PI.
 
-**ActinTrackCV.** Second author. Built the R Shiny interface and a synthetic ground-truth benchmark (subpixel motion, noise, photobleaching) whose accuracy gates run in CI.
+[HarvestDB](https://github.com/Sapkota-Lab/HarvestDB) <sub>&nbsp; 2026</sub>  
+The lab's app for logging and querying harvest data. I built the importer, upload validation and its test suite.
 
-**What Makes a Bird Strike Damaging?** Solo STA 305 project on 52,654 FAA wildlife-strike reports: cleaning, exploratory analysis, and logistic-regression models comparing altitude and speed as predictors of aircraft damage.
+[ActinTrackCV](https://github.com/Sapkota-Lab/ActinTrackCV) <sub>&nbsp; 2026</sub>  
+Tracks protein filament motion in microscopy video. Second author; I built the interface and the benchmark it's tested against.
 
-</details>
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/h-stack-dark.svg" />
-  <img src="assets/h-stack-light.svg" alt="03 Toolkit" width="100%" />
-</picture>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,r,postgres,pytorch,sklearn,opencv,fastapi,react,nodejs,ts,docker,githubactions,linux&perline=13" alt="Python, R, PostgreSQL, PyTorch, scikit-learn, OpenCV, FastAPI, React, Node.js, TypeScript, Docker, GitHub Actions, Linux" />
-</p>
-
-<p align="center"><sub>Also: SQL · Ultralytics YOLO · LLM APIs · embeddings & hybrid retrieval (pgvector) · pandas · tidyverse · SLURM/HPC</sub></p>
+[What makes a bird strike damaging?](https://github.com/STA305-F26/project-wildlife-strikes-leulenq) <sub>&nbsp; 2026</sub>  
+A study of 52,654 FAA reports asking whether altitude or speed better predicts damage to the aircraft.
 
 <br />
 
-<p align="center"><sub>Most interested in AI for aviation and other safety-critical systems.</sub></p>
+**Tools**
+
+Python, R and SQL day to day. PyTorch and scikit-learn for models, PostgreSQL for data, React and Node when something needs an interface.
+
+<br />
+
+**Elsewhere**
+
+[LinkedIn](https://www.linkedin.com/in/leulenquanhone) &nbsp;·&nbsp; [leulenq@gmail.com](mailto:leulenq@gmail.com)
+
+<sub>Looking for Summer 2027 internships in applied AI and data science.</sub>

@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70">
-<text x="2" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="2" fill="#d4ae62">02</text>
-<text x="44" y="46" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#efe9dd">Selected work</text>
-<text x="1198" y="45" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8d95a1">click any card for the repo</text>
-<line x1="2" y1="64" x2="1198" y2="64" stroke="#252c36"/>
-<line x1="2" y1="64" x2="120" y2="64" stroke="#d4ae62" stroke-width="2"/>
-</svg>
