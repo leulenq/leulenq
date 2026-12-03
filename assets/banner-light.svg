@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<rect width="1200" height="320" rx="14" fill="#faf8f3"/>
+<rect x="0.5" y="0.5" width="1199" height="319" rx="14" fill="none" stroke="#e4dfd3"/>
+<text x="56" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="3" fill="#a8843c">APPLIED AI · DATA SCIENCE · COMPUTER VISION</text>
+<text x="54" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#16181c">Leul Enquanhone</text>
+<text x="56" y="194" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#6b7079">I build AI and data tools that people use to search, review, and decide.</text>
+<line x1="56" y1="232" x2="640" y2="232" stroke="#e4dfd3"/>
+<text x="56" y="266" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#16181c">Statistics &amp; Data Science · University of Kentucky · Certificate in AI · May 2028</text>
+<line x1="720" y1="48" x2="720" y2="272" stroke="#e4dfd3"/>
+<text x="760" y="86" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#a8843c">0.88</text>
+<text x="760" y="106" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#6b7079">mAP50 · stomata detector on unseen varieties</text>
+<text x="760" y="142" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#a8843c">5,633</text>
+<text x="760" y="162" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#6b7079">candidates scored on UK&#x27;s GPU cluster</text>
+<text x="760" y="198" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#a8843c">$24,798</text>
+<text x="760" y="218" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#6b7079">AI research award · PlantAI Forge</text>
+<text x="760" y="254" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#a8843c">Jan 2027</text>
+<text x="760" y="274" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#6b7079">Pholio launch</text>
+</svg>
